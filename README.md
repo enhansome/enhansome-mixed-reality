@@ -78,7 +78,7 @@
 
 * **ParrelSync (multiplayer)** - [Tool for synchronizing multiplayer sessions in Unity](https://github.com/VeriorPies/ParrelSync) ⭐ 6,143 | 🐛 47 | 🌐 C# | 📅 2026-06-16.
 * [Ezy Slice](https://github.com/DavidArayan/ezy-slice) ⭐ 2,279 | 🐛 10 | 🌐 C# | 📅 2023-08-10 - Mesh slicing framework for Unity.
-* [OpenAI](https://github.com/srcnalt/OpenAI-Unity) ⭐ 841 | 🐛 30 | 🌐 C# | 📅 2024-11-27 - Integration of OpenAI services with Unity.
+* [OpenAI](https://github.com/srcnalt/OpenAI-Unity) ⭐ 842 | 🐛 30 | 🌐 C# | 📅 2026-11-30 - Integration of OpenAI services with Unity.
 * **Unity third person character controller** - [Pre-built character controller for Unity](https://assetstore.unity.com/packages/essentials/characters/standard-assets-32351).
 * **Unity Gaming Services (Netcode)** - [Networking services provided by Unity for game development](https://unity.com/products/multiplay).
 * **Unity Relay** - [Networking relay service for Unity games](https://unity.com/products/multiplay).
@@ -87,8 +87,8 @@
 
 ## SDKs
 
-* **MR Utility Kit** - [Utility kit for mixed reality development](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,078 | 🐛 6 | 🌐 C# | 📅 2026-07-24.
-* **MRTK** - [Mixed Reality Toolkit by Microsoft](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,078 | 🐛 6 | 🌐 C# | 📅 2026-07-24.
+* **MR Utility Kit** - [Utility kit for mixed reality development](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,079 | 🐛 6 | 🌐 C# | 📅 2026-07-24.
+* **MRTK** - [Mixed Reality Toolkit by Microsoft](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,079 | 🐛 6 | 🌐 C# | 📅 2026-07-24.
 * **LOVR** - [Lua Virtual Reality Framework](https://github.com/bjornbytes/lovr) ⭐ 2,634 | 🐛 27 | 🌐 C | 📅 2026-11-28
 * **Reality Accelerator Toolkit** - [Collection of tools and samples for building high-quality MR experiences](https://github.com/meta-quest/reality-accelerator-toolkit) ⭐ 152 | 🐛 17 | 🌐 TypeScript | 📅 2026-02-28.
 * **Meta XR all-in-one SDK** - [Comprehensive SDK for developing Meta XR applications](https://developer.oculus.com/downloads/package/oculus-integration/).
@@ -156,8 +156,8 @@
 * [First Hand](https://github.com/oculus-samples/Unity-FirstHand) ⭐ 316 | 🐛 6 | 🌐 C# | 📅 2026-05-28 - Hand interaction sample projects.
 * [VR Alchemy Lab](https://github.com/Unity-Technologies/VRAlchemyLab) ⭐ 315 | 🐛 1 | 🌐 C# | 📅 2026-04-07 - VR interaction sample projects.
 * [Phanto](https://github.com/oculus-samples/Unity-Phanto) ⭐ 276 | 🐛 1 | 🌐 C# | 📅 2026-05-28 - VR interaction sample project.
-* [Mixed Reality Example for Meta-OpenXR](https://github.com/Unity-Technologies/mr-example-meta-openxr) ⭐ 144 | 🐛 0 | 🌐 C# | 📅 2025-10-23 - Example project for Meta-OpenXR.
-* [Move Fast](https://github.com/Unity-Technologies/mr-example-meta-openxr) ⭐ 144 | 🐛 0 | 🌐 C# | 📅 2025-10-23 - Mixed reality interaction sample project.
+* [Mixed Reality Example for Meta-OpenXR](https://github.com/Unity-Technologies/mr-example-meta-openxr) ⭐ 145 | 🐛 0 | 🌐 C# | 📅 2025-10-23 - Example project for Meta-OpenXR.
+* [Move Fast](https://github.com/Unity-Technologies/mr-example-meta-openxr) ⭐ 145 | 🐛 0 | 🌐 C# | 📅 2025-10-23 - Mixed reality interaction sample project.
 * [Ultimate Glove Ball](https://github.com/oculus-samples/Unity-UltimateGloveBall) ⭐ 129 | 🐛 1 | 🌐 C# | 📅 2026-01-24 - VR glove interaction sample project.
 * [Whisperer](https://github.com/oculus-samples/voicesdk-samples-whisperer) ⭐ 82 | 🐛 0 | 🌐 C# | 📅 2026-05-28 - Voice SDK sample projects.
 * [White Christmas](https://github.com/GlamrHQ/WhiteChristmas) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2025-03-07 - Object Detection in Meta Quest Headset
@@ -269,4 +269,4 @@ Feel free to reach out to me on [Twitter/X](https://x.com/saurabhchalke) for any
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
