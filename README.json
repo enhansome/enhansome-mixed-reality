@@ -19,7 +19,7 @@
             "open_issues": 23,
             "owner": "RyanNielson",
             "repo": "awesome-unity",
-            "stars": 7084,
+            "stars": 7085,
             "topics": [
               "awesome-list",
               "game-development",
@@ -73,7 +73,7 @@
             "id": 264454828,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-06-16T02:32:20Z",
+            "last_commit": "2026-12-01T07:03:52Z",
             "open_issues": 47,
             "owner": "VeriorPies",
             "repo": "ParrelSync",
@@ -154,7 +154,7 @@
             "open_issues": 6,
             "owner": "microsoft",
             "repo": "MixedRealityToolkit-Unity",
-            "stars": 6079,
+            "stars": 6080,
             "topics": [
               "hololens",
               "holotoolkit",
@@ -185,7 +185,7 @@
             "open_issues": 6,
             "owner": "microsoft",
             "repo": "MixedRealityToolkit-Unity",
-            "stars": 6079,
+            "stars": 6080,
             "topics": [
               "hololens",
               "holotoolkit",
@@ -216,7 +216,7 @@
             "open_issues": 27,
             "owner": "bjornbytes",
             "repo": "lovr",
-            "stars": 2634,
+            "stars": 2636,
             "topics": [
               "game-engine",
               "gamedev",
@@ -296,7 +296,7 @@
             "open_issues": 0,
             "owner": "googlevr",
             "repo": "tilt-brush",
-            "stars": 2262,
+            "stars": 2263,
             "topics": []
           },
           "first_seen": "2026-08-28T15:24:42.589Z"
@@ -334,7 +334,7 @@
             "id": 333158293,
             "language": "C#",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T21:00:17Z",
+            "last_commit": "2026-12-01T20:18:44Z",
             "open_issues": 105,
             "owner": "icosa-foundation",
             "repo": "open-brush",
@@ -631,7 +631,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T13:44:30.099Z",
+    "last_updated": "2026-12-01T21:09:27.507Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌟 A curated list of awesome resources for Mixed Reality development.",
