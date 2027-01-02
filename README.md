@@ -76,9 +76,9 @@
 
 ## Packages & Services
 
-* **ParrelSync (multiplayer)** - [Tool for synchronizing multiplayer sessions in Unity](https://github.com/VeriorPies/ParrelSync) ⭐ 6,144 | 🐛 47 | 🌐 C# | 📅 2026-12-01.
-* [Ezy Slice](https://github.com/DavidArayan/ezy-slice) ⭐ 2,280 | 🐛 10 | 🌐 C# | 📅 2023-08-10 - Mesh slicing framework for Unity.
-* [OpenAI](https://github.com/srcnalt/OpenAI-Unity) ⭐ 843 | 🐛 30 | 🌐 C# | 📅 2026-11-30 - Integration of OpenAI services with Unity.
+* **ParrelSync (multiplayer)** - [Tool for synchronizing multiplayer sessions in Unity](https://github.com/VeriorPies/ParrelSync) ⭐ 6,156 | 🐛 44 | 🌐 C# | 📅 2026-12-12.
+* [Ezy Slice](https://github.com/DavidArayan/ezy-slice) ⭐ 2,280 | 🐛 12 | 🌐 C# | 📅 2023-08-10 - Mesh slicing framework for Unity.
+* [OpenAI](https://github.com/srcnalt/OpenAI-Unity) ⭐ 844 | 🐛 30 | 🌐 C# | 📅 2026-11-30 - Integration of OpenAI services with Unity.
 * **Unity third person character controller** - [Pre-built character controller for Unity](https://assetstore.unity.com/packages/essentials/characters/standard-assets-32351).
 * **Unity Gaming Services (Netcode)** - [Networking services provided by Unity for game development](https://unity.com/products/multiplay).
 * **Unity Relay** - [Networking relay service for Unity games](https://unity.com/products/multiplay).
@@ -87,10 +87,10 @@
 
 ## SDKs
 
-* **MR Utility Kit** - [Utility kit for mixed reality development](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,080 | 🐛 6 | 🌐 C# | 📅 2026-07-24.
-* **MRTK** - [Mixed Reality Toolkit by Microsoft](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,080 | 🐛 6 | 🌐 C# | 📅 2026-07-24.
-* **LOVR** - [Lua Virtual Reality Framework](https://github.com/bjornbytes/lovr) ⭐ 2,636 | 🐛 27 | 🌐 C | 📅 2026-12-02
-* **Reality Accelerator Toolkit** - [Collection of tools and samples for building high-quality MR experiences](https://github.com/meta-quest/reality-accelerator-toolkit) ⭐ 152 | 🐛 17 | 🌐 TypeScript | 📅 2026-02-28.
+* **MR Utility Kit** - [Utility kit for mixed reality development](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,077 | 🐛 5 | 🌐 C# | 📅 2026-12-03.
+* **MRTK** - [Mixed Reality Toolkit by Microsoft](https://github.com/microsoft/MixedRealityToolkit-Unity) ⭐ 6,077 | 🐛 5 | 🌐 C# | 📅 2026-12-03.
+* **LOVR** - [Lua Virtual Reality Framework](https://github.com/bjornbytes/lovr) ⭐ 2,650 | 🐛 24 | 🌐 C | 📅 2027-01-01
+* **Reality Accelerator Toolkit** - [Collection of tools and samples for building high-quality MR experiences](https://github.com/meta-quest/reality-accelerator-toolkit) ⭐ 153 | 🐛 17 | 🌐 TypeScript | 📅 2026-02-28.
 * **Meta XR all-in-one SDK** - [Comprehensive SDK for developing Meta XR applications](https://developer.oculus.com/downloads/package/oculus-integration/).
 * **Meta Building Blocks** - [Pre-built components for XR development](https://developer.oculus.com/documentation/unity/unity-prefabs-building-blocks/).
 * **Meta Spatial SDK** - [Native Android Framework for Meta XR](https://developers.meta.com/horizon/develop/spatial-sdk)
@@ -148,18 +148,18 @@
 
 ## GitHub Projects
 
-* [AR Foundation Samples](https://github.com/Unity-Technologies/arfoundation-samples) ⭐ 3,438 | 🐛 32 | 🌐 C# | 📅 2026-09-03 - Sample projects for AR Foundation.
+* [AR Foundation Samples](https://github.com/Unity-Technologies/arfoundation-samples) ⭐ 3,438 | 🐛 33 | 🌐 C# | 📅 2026-09-03 - Sample projects for AR Foundation.
 * [Tilt Brush](https://github.com/googlevr/tilt-brush) ⚠️ Archived - The OG Painting App in VR created by Google in 2016 (not being maintained anymore though, but continued in spirit by Open Brush)
-* [XR Interaction Toolkit Example](https://github.com/Unity-Technologies/XR-Interaction-Toolkit-Examples) ⭐ 1,318 | 🐛 90 | 🌐 C# | 📅 2026-02-14 - Example projects for XR Interaction Toolkit.
-* [Open Brush](https://github.com/icosa-foundation/open-brush) ⭐ 1,148 | 🐛 106 | 🌐 C# | 📅 2026-12-02 - Open-source VR painting application.
-* [The World Beyond](https://github.com/oculus-samples/Unity-TheWorldBeyond) ⭐ 371 | 🐛 0 | 🌐 C# | 📅 2026-05-28 - Sample project for world-building in VR.
-* [First Hand](https://github.com/oculus-samples/Unity-FirstHand) ⭐ 316 | 🐛 6 | 🌐 C# | 📅 2026-05-28 - Hand interaction sample projects.
+* [XR Interaction Toolkit Example](https://github.com/Unity-Technologies/XR-Interaction-Toolkit-Examples) ⭐ 1,320 | 🐛 90 | 🌐 C# | 📅 2026-02-14 - Example projects for XR Interaction Toolkit.
+* [Open Brush](https://github.com/icosa-foundation/open-brush) ⭐ 1,159 | 🐛 117 | 🌐 C# | 📅 2027-01-01 - Open-source VR painting application.
+* [The World Beyond](https://github.com/oculus-samples/Unity-TheWorldBeyond) ⭐ 372 | 🐛 0 | 🌐 C# | 📅 2026-12-23 - Sample project for world-building in VR.
+* [First Hand](https://github.com/oculus-samples/Unity-FirstHand) ⭐ 317 | 🐛 6 | 🌐 C# | 📅 2026-12-18 - Hand interaction sample projects.
 * [VR Alchemy Lab](https://github.com/Unity-Technologies/VRAlchemyLab) ⭐ 315 | 🐛 1 | 🌐 C# | 📅 2026-04-07 - VR interaction sample projects.
-* [Phanto](https://github.com/oculus-samples/Unity-Phanto) ⭐ 276 | 🐛 1 | 🌐 C# | 📅 2026-05-28 - VR interaction sample project.
+* [Phanto](https://github.com/oculus-samples/Unity-Phanto) ⭐ 276 | 🐛 1 | 🌐 C# | 📅 2026-12-23 - VR interaction sample project.
 * [Mixed Reality Example for Meta-OpenXR](https://github.com/Unity-Technologies/mr-example-meta-openxr) ⭐ 145 | 🐛 0 | 🌐 C# | 📅 2025-10-23 - Example project for Meta-OpenXR.
 * [Move Fast](https://github.com/Unity-Technologies/mr-example-meta-openxr) ⭐ 145 | 🐛 0 | 🌐 C# | 📅 2025-10-23 - Mixed reality interaction sample project.
-* [Ultimate Glove Ball](https://github.com/oculus-samples/Unity-UltimateGloveBall) ⭐ 129 | 🐛 1 | 🌐 C# | 📅 2026-01-24 - VR glove interaction sample project.
-* [Whisperer](https://github.com/oculus-samples/voicesdk-samples-whisperer) ⭐ 82 | 🐛 0 | 🌐 C# | 📅 2026-05-28 - Voice SDK sample projects.
+* [Ultimate Glove Ball](https://github.com/oculus-samples/Unity-UltimateGloveBall) ⭐ 129 | 🐛 1 | 🌐 C# | 📅 2026-12-18 - VR glove interaction sample project.
+* [Whisperer](https://github.com/oculus-samples/voicesdk-samples-whisperer) ⭐ 82 | 🐛 0 | 🌐 C# | 📅 2026-12-11 - Voice SDK sample projects.
 * [White Christmas](https://github.com/GlamrHQ/WhiteChristmas) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2025-03-07 - Object Detection in Meta Quest Headset
 * [Oculus Samples](https://github.com/oculus-samples) - Sample projects provided by Oculus.
 * [Unity Showcase](https://developer.oculus.com/documentation/unity/unity-showcases/) - Showcase of Unity projects.
@@ -252,7 +252,7 @@ Thanks to Robert Scoble for his valuable contribution. Here are the lists of VR/
 
 ## Other Awesome XR Lists
 
-* [Awesome visionOS](https://github.com/tomkrikorian/awesome-visionOS) ⭐ 378 | 🐛 3 | 🌐 JavaScript | 📅 2026-06-16
+* [Awesome visionOS](https://github.com/tomkrikorian/awesome-visionOS) ⭐ 378 | 🐛 4 | 🌐 JavaScript | 📅 2026-06-16
 * [Awesome Meta Spatial SDK](https://github.com/tomkrikorian/awesome-meta-spatial-sdk) ⭐ 5 | 🐛 0 | 📅 2025-02-17
 
 ## Contribute
@@ -269,4 +269,4 @@ Feel free to reach out to me on [Twitter/X](https://x.com/saurabhchalke) for any
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
